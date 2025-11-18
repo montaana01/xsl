@@ -3,5 +3,8 @@
     <xsl:output method="xml"/>
     <xsl:template match="/list">
         <!--Here need loop for reading each "tourists" item, I think better replace list for tourists and tourists as child of list replace as tourist as child of tourists or list.-->
+        <xsl:for-each select="tourists">
+            <xsl:value-of select="."/>
+        </xsl:for-each>
     </xsl:template>
 </xsl:stylesheet>
